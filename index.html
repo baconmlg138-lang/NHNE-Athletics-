@@ -128,6 +128,42 @@
   ]
 }
 </script>
+<style id="nhne-initiatives-design">
+/* Homepage-only styling, embedded to avoid stale external CSS. */
+#initiatives{padding:clamp(56px,7vw,96px) 0;background:radial-gradient(ellipse at 85% 0%,#203c66 0%,transparent 58%),#0B1F3E;color:#fff;border-top:4px solid #CBA135;overflow:hidden;}
+#initiatives .ni-wrap{max-width:1240px;width:100%;margin:auto;padding:0 clamp(20px,4vw,48px);}
+#initiatives .ni-initiatives-intro{max-width:800px;margin:0 auto clamp(30px,4vw,46px);text-align:center;}
+#initiatives .ni-kick{display:inline-flex;align-items:center;gap:12px;color:#E8C766;font-size:12px;font-weight:800;letter-spacing:2.8px;text-transform:uppercase;margin:0 0 16px;}
+#initiatives .ni-kick::before,#initiatives .ni-kick::after{content:"";width:28px;height:1px;background:#CBA135;}
+#initiatives .ni-sec-h{color:#fff;font-family:'Anton',Impact,'Arial Narrow',sans-serif;font-size:clamp(32px,4.3vw,52px);line-height:1.13;margin:0 0 17px;letter-spacing:.4px;text-transform:uppercase;}
+#initiatives .ni-sec-h span{color:#E8C766;}
+#initiatives .ni-lead{color:#d5deeb;font-size:clamp(15px,1.5vw,17px);line-height:1.65;max-width:730px;margin:0 auto;}
+#initiatives .ni-initiatives-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:22px;}
+#initiatives .ni-initiative-card{display:flex;flex-direction:column;min-width:0;background:#F8F6F1;color:#1B2637;border-radius:15px;overflow:hidden;box-shadow:0 14px 34px #0004;border:1px solid #ffffff26;transition:transform .2s ease,box-shadow .2s ease;}
+#initiatives .ni-media{position:relative;aspect-ratio:1.78;background:#173A73;overflow:hidden;}
+#initiatives .ni-media img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .4s ease;}
+#initiatives .ni-media::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 20%,#071527b3 100%);pointer-events:none;}
+#initiatives .ni-initiative-num{position:absolute;z-index:1;bottom:14px;left:16px;background:#E8C766;color:#0B1F3E;min-width:46px;height:40px;padding:0 9px;display:grid;place-items:center;border-radius:6px;font-size:17px;font-weight:800;line-height:1;}
+#initiatives .ni-tag{position:absolute;z-index:1;bottom:18px;left:75px;color:white;text-transform:uppercase;font-size:11px;letter-spacing:1.7px;font-weight:800;text-shadow:0 1px 4px #000;}
+#initiatives .ni-body{display:flex;flex:1;flex-direction:column;padding:23px 22px 20px;border-top:4px solid #CBA135;}
+#initiatives .ni-body h3{color:#0B1F3E;font-family:'Anton',Impact,'Arial Narrow',sans-serif;font-size:clamp(23px,2.2vw,28px);line-height:1.16;letter-spacing:.2px;margin:0 0 12px;text-transform:uppercase;}
+#initiatives .ni-initiative-statement{font-size:15px;font-weight:800;line-height:1.5;color:#1B2637;margin:0 0 14px;}
+#initiatives .ni-body ul{padding:0 0 0 18px;margin:0 0 20px;color:#4b596d;font-size:14px;line-height:1.58;}
+#initiatives .ni-body li+li{margin-top:6px;}
+#initiatives .ni-body li::marker{color:#937018;}
+#initiatives .ni-initiative-activities{margin-top:auto;padding:14px;background:#ede9df;border-left:3px solid #CBA135;border-radius:0 7px 7px 0;}
+#initiatives .ni-initiative-activities h4{font-size:10px;font-weight:800;letter-spacing:1.6px;color:#735614;text-transform:uppercase;margin:0 0 6px;line-height:1.4;}
+#initiatives .ni-initiative-activities p{font-size:14px;color:#344257;line-height:1.5;margin:0;}
+#initiatives .ni-initiative-link{margin-top:17px;display:flex;align-items:center;justify-content:space-between;gap:8px;min-height:44px;padding:10px 13px;color:#fff;background:#0B1F3E;border-radius:7px;text-decoration:none;font-size:13px;font-weight:800;line-height:1.35;transition:background .2s ease,color .2s ease;}
+#initiatives .ni-initiative-link span{font-size:20px;line-height:1;flex:none;color:#E8C766;}
+#initiatives .ni-initiative-link:hover{background:#173A73;color:#fff;}
+#initiatives .ni-initiative-link:focus-visible{outline:3px solid #CBA135;outline-offset:3px;}
+@media(min-width:680px) and (max-width:899px){#initiatives .ni-initiatives-grid{max-width:560px;margin:auto;}#initiatives .ni-media{aspect-ratio:2.2;}}
+@media(min-width:900px){#initiatives .ni-initiatives-grid{grid-template-columns:repeat(3,minmax(0,1fr));}#initiatives .ni-body h3{min-height:2.32em;}#initiatives .ni-body{padding:24px 20px 20px;}#initiatives .ni-initiative-activities{min-height:108px;}}
+@media(min-width:1150px){#initiatives .ni-body{padding:25px 24px 24px;}}
+@media(hover:hover) and (prefers-reduced-motion:no-preference){#initiatives .ni-initiative-card:hover{transform:translateY(-5px);box-shadow:0 20px 40px #0006;}#initiatives .ni-initiative-card:hover img{transform:scale(1.045);}}
+@media(prefers-reduced-motion:reduce){#initiatives .ni-initiative-card,#initiatives .ni-media img,#initiatives .ni-initiative-link{transition:none;}}
+</style>
 </head>
 <body>
 <a class="skip-link" href="#top">Skip to main content</a>
@@ -367,65 +403,65 @@
   </section>
 
   <!-- OUR THREE INITIATIVES -->
-  <section id="initiatives" class="initiatives-sec" aria-labelledby="initiatives-title">
-    <div class="wrap">
-      <div class="center initiatives-intro">
-        <span class="kick">Our Initiatives</span>
-        <h2 class="sec-h" id="initiatives-title">Building athletes. Uniting communities.</h2>
-        <p class="lead">We use sports to develop athletes into leaders and to bring peace and unity to our community by fostering growth in mind, body and spirit.</p>
-      </div>
-      <div class="initiatives-grid">
-        <article class="initiative-card" aria-labelledby="initiative-1">
-          <div class="initiative-heading">
-            <span class="initiative-num" aria-hidden="true">01</span>
-            <h3 id="initiative-1">Purpose Over Performance</h3>
-          </div>
-          <p class="initiative-statement">Your worth comes from God’s calling, and your gift for sports serves a bigger purpose.</p>
-          <ul>
-            <li>Your identity is defined by who God called you to be, not by your performance.</li>
-            <li>Your love and skill for sports serve a purpose beyond competition.</li>
-          </ul>
-          <div class="initiative-activities">
-            <h4>Initiative focus</h4>
-            <p>Basketball showcases that bring athletes, community figures and the wider community together.</p>
-          </div>
-          <a class="initiative-link" href="mentorship.html">Explore athlete mentorship <span aria-hidden="true">→</span></a>
-        </article>
-        <article class="initiative-card" aria-labelledby="initiative-2">
-          <div class="initiative-heading">
-            <span class="initiative-num" aria-hidden="true">02</span>
-            <h3 id="initiative-2">Athlete Mental Health</h3>
-          </div>
-          <p class="initiative-statement">Athletes carry heavy mental loads, and we can meet them with care and support.</p>
-          <ul>
-            <li>Recognize pressure, exhaustion, burnout and depression.</li>
-            <li>Create space for honest conversations and support.</li>
-          </ul>
-          <div class="initiative-activities">
-            <h4>Initiative focus</h4>
-            <p>Regular podcast interviews and athlete dialogues, with potential mental health partnerships.</p>
-          </div>
-          <a class="initiative-link" href="podcast.html">Explore our podcast <span aria-hidden="true">→</span></a>
-        </article>
-        <article class="initiative-card" aria-labelledby="initiative-3">
-          <div class="initiative-heading">
-            <span class="initiative-num" aria-hidden="true">03</span>
-            <h3 id="initiative-3">Unity in Action</h3>
-          </div>
-          <p class="initiative-statement">Sports bring people and communities together, promoting collaboration and non-violence.</p>
-          <ul>
-            <li>Create an atmosphere where we come together, help and support one another.</li>
-            <li>Use sports to foster peace and unity in our community.</li>
-          </ul>
-          <div class="initiative-activities">
-            <h4>Initiative focus</h4>
-            <p>Heavenly sports culture education and panel discussions.</p>
-          </div>
-          <a class="initiative-link" href="outreach.html">Explore community outreach <span aria-hidden="true">→</span></a>
-        </article>
-      </div>
-    </div>
-  </section>
+<section aria-labelledby="initiatives-title" id="initiatives">
+<div class="ni-wrap">
+<div class="ni-center ni-initiatives-intro">
+<span class="ni-kick">Our Three Initiatives</span>
+<h2 class="ni-sec-h" id="initiatives-title">Building athletes.<br/><span>Uniting communities.</span></h2>
+<p class="ni-lead">We use sports to develop athletes into leaders and to bring peace and unity to our community by fostering growth in mind, body and spirit.</p>
+</div>
+<div class="ni-initiatives-grid">
+<article aria-labelledby="initiative-1" class="ni-initiative-card"><div class="ni-media"><img alt="Athletes playing basketball outdoors" decoding="async" loading="lazy" src="assets/images/gallery-basketball-linwood.jpg"/><span aria-hidden="true" class="ni-initiative-num">01</span><span class="ni-tag">Purpose</span></div><div class="ni-body">
+
+
+<h3 id="initiative-1">Purpose Over Performance</h3>
+
+<p class="ni-initiative-statement">Your worth comes from God’s calling, and your gift for sports serves a bigger purpose.</p>
+<ul>
+<li>Your identity is defined by who God called you to be, not by your performance.</li>
+<li>Your love and skill for sports serve a purpose beyond competition.</li>
+</ul>
+<div class="ni-initiative-activities">
+<h4>Initiative focus</h4>
+<p>Basketball showcases that bring athletes, community figures and the wider community together.</p>
+</div>
+<a class="ni-initiative-link" href="mentorship.html">Explore athlete mentorship <span aria-hidden="true">→</span></a>
+</div></article>
+<article aria-labelledby="initiative-2" class="ni-initiative-card"><div class="ni-media"><img alt="An athlete sitting alone in a locker room" decoding="async" loading="lazy" src="assets/images/locker-room.jpg"/><span aria-hidden="true" class="ni-initiative-num">02</span><span class="ni-tag">Well-being</span></div><div class="ni-body">
+
+
+<h3 id="initiative-2">Athlete Mental Health</h3>
+
+<p class="ni-initiative-statement">Athletes carry heavy mental loads, and we can meet them with care and support.</p>
+<ul>
+<li>Recognize pressure, exhaustion, burnout and depression.</li>
+<li>Create space for honest conversations and support.</li>
+</ul>
+<div class="ni-initiative-activities">
+<h4>Initiative focus</h4>
+<p>Regular podcast interviews and athlete dialogues, with potential mental health partnerships.</p>
+</div>
+<a class="ni-initiative-link" href="podcast.html">Explore our podcast <span aria-hidden="true">→</span></a>
+</div></article>
+<article aria-labelledby="initiative-3" class="ni-initiative-card"><div class="ni-media"><img alt="Soccer players shaking hands on a field" decoding="async" loading="lazy" src="assets/images/gallery-soccer-handshake.jpg"/><span aria-hidden="true" class="ni-initiative-num">03</span><span class="ni-tag">Community</span></div><div class="ni-body">
+
+
+<h3 id="initiative-3">Unity in Action</h3>
+
+<p class="ni-initiative-statement">Sports bring people and communities together, promoting collaboration and non-violence.</p>
+<ul>
+<li>Create an atmosphere where we come together, help and support one another.</li>
+<li>Use sports to foster peace and unity in our community.</li>
+</ul>
+<div class="ni-initiative-activities">
+<h4>Initiative focus</h4>
+<p>Heavenly sports culture education and panel discussions.</p>
+</div>
+<a class="ni-initiative-link" href="outreach.html">Explore community outreach <span aria-hidden="true">→</span></a>
+</div></article>
+</div>
+</div>
+</section>
 
   <!-- MEET THE TEAM -->
   <section id="staff" class="staff-sec">
